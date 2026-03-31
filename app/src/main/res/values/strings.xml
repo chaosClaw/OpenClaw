@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Qwen 语音助手</string>
+    <string name="hold_to_speak">按住说话</string>
+    <string name="status_ready">按住麦克风开始说话</string>
+    <string name="status_recording">正在聆听...</string>
+    <string name="status_processing">处理中...</string>
+    <string name="status_playing">回复中...</string>
+    <string name="settings">设置</string>
+    <string name="clear_history">清空对话</string>
+</resources>

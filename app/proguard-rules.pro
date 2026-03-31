@@ -1,0 +1,3 @@
+-keep class com.example.qwenvoice.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**

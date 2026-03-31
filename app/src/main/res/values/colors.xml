@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand colors -->
+    <color name="colorPrimary">#1565C0</color>
+    <color name="colorPrimaryDark">#0D47A1</color>
+    <color name="colorAccent">#42A5F5</color>
+
+    <!-- Background -->
+    <color name="bg_main">#F5F7FA</color>
+    <color name="bg_bottom">#FFFFFF</color>
+
+    <!-- Bubbles -->
+    <color name="bubble_user">#1976D2</color>
+    <color name="bubble_assistant">#FFFFFF</color>
+
+    <!-- Mic button states -->
+    <color name="mic_idle">#1976D2</color>
+    <color name="mic_recording">#E53935</color>
+    <color name="mic_processing">#FB8C00</color>
+    <color name="mic_playing">#43A047</color>
+
+    <!-- Text -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Avatar -->
+    <color name="avatar_bg">#1565C0</color>
+
+    <!-- Status bar -->
+    <color name="statusBarColor">#0D47A1</color>
+</resources>
